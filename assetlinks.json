@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.investgustavo10_ship_it.twa",
+        "sha256_cert_fingerprints": ["7A:D4:18:0A:B4:3C:AD:CC:39:C3:DA:E8:5B:29:55:E4:4A:7D:80:DA:29:A7:CC:2D:13:87:88:99:B2:E6:64:CB"]
+      }
+    }]
